@@ -1,0 +1,1 @@
+meant to be used with STM micro eval board with LCD. serial ports are multiple
